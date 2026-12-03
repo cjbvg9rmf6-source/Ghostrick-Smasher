@@ -1,6 +1,6 @@
 {
-  "index.html": "f549e8fb8fcfc8b062a5f0ad599248a024189a7863ae6d27dafe5806a578431a",
-  "test-3000m.html": "310e32bdccd23cad0c1a721cb41c65fc3a2222d41e58c6814d2aab8236673fd5",
+  "index.html": "62dc402ea54dd65937d61b23c4168d92520e33801867d9e32993cbf83de138f9",
+  "test-3000m.html": "d8e42997c0d8b094341f278e2de64e9e829cf27d8afca6796faf68d73e0474ea",
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "confetti_cannonade.mp3": "aa8f0119e3eb7c731bf56c9c7ebaaf39ef068f4297df602efcf47c9d11270718",
   "README.md": "e73ac8ace3cd4dcae8742930c0c166ee6662211557c8bf52b797a912d1a67f4b",
@@ -203,5 +203,8 @@
   "assets/dullahan_attack0-gallop.webp": "9b3ac24c263ec3b39372b8edb19da94be33eb5104996e30b966a53782af59843",
   "assets/dullahan_death0-gallop.webp": "a0768d090efed29ad7962e9defc18cde7735a2a275fd0b5f48f8a3178a8e1e01",
   "assets/frost-restored-0.webp": "9f9a928e9ec7144022b7662535cdcebb55988364b738068e5ce32212e4ab0d2c",
-  "assets/frost-restored-1.webp": "fe0d326d0f2d0831f74045a7ad675a1cb23bf843dc80080c0021d52a363efd41"
+  "assets/frost-restored-1.webp": "fe0d326d0f2d0831f74045a7ad675a1cb23bf843dc80080c0021d52a363efd41",
+  "assets/frost-walk2-v1.webp": "d25ac8199eeb2a411b581ac7f090db5dbc21465ef5730fee09ad152aefec4177",
+  "assets/frost-attack-v1.webp": "68475d2b53723f6e47a2002f6f37d3477f71107651070d56f047f15047e522fe",
+  "assets/frost-death-v1.webp": "710af98aba2fe18d7f66745d4a0f91e231031a68db3206d8e1a517d880489d3e"
 }
