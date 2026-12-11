@@ -1,1 +1,15 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ghostrick Smasher</title><style id="game-tap-zoom">:where(html,body,body *){touch-action:manipulation}</style><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#100c26;color:#f7ecff;font:16px system-ui;text-align:center}button{font:inherit}</style><script src="ghostrick-usage.js?v=1"></script></head><body><main><p id="load" role="status">ゲームを読み込み中 • Loading game • 正在加载游戏</p><noscript>JavaScript が必要です / JavaScript is required / 需要启用 JavaScript</noscript></main><script src="./smasher-locales.js?v=fan-notice-1"></script></body></html>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Ghostrick Smasher</title><style id="game-tap-zoom">:where(html,body,body *){touch-action:pan-x pan-y}</style><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#100c26;color:#f7ecff;font:16px system-ui;text-align:center}button{font:inherit}</style><script src="ghostrick-usage.js?v=1"></script><style data-game-zoom-lock="1">:where(html,body){touch-action:pan-x pan-y}</style><script data-game-zoom-lock="1">(()=>{
+  const cancel = event => { if (event.cancelable) event.preventDefault(); };
+  const opts = { capture:true, passive:false };
+  for (const type of ['gesturestart','gesturechange','gestureend']) {
+    window.addEventListener(type,cancel,opts);
+  }
+  // Chromium and Firefox report trackpad pinch as a Ctrl+wheel event.
+  window.addEventListener('wheel',event=>{if(event.ctrlKey)cancel(event);},opts);
+  window.addEventListener('keydown',event=>{
+    if (!(event.ctrlKey || event.metaKey) || event.altKey) return;
+    if (['+','=','-','0','Add','Subtract'].includes(event.key) ||
+        ['NumpadAdd','NumpadSubtract','Numpad0'].includes(event.code)) cancel(event);
+  },opts);
+})();
+</script></head><body><main><p id="load" role="status">ゲームを読み込み中 • Loading game • 正在加载游戏</p><noscript>JavaScript が必要です / JavaScript is required / 需要启用 JavaScript</noscript></main><script src="./smasher-locales.js?v=zoom-lock-1"></script></body></html>
