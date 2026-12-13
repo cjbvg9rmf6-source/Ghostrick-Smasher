@@ -146,6 +146,7 @@ body.force-landscape .rank-celebration{width:min(30vw,180px)}
 <h2 id="optionsHeading">オプション</h2>
 <label class="volume-row" for="bgmVolume"><span>BGMの音量</span><output id="bgmVolumeValue" for="bgmVolume"></output><input id="bgmVolume" type="range" min="0" max="100" step="1"></label>
 <label class="volume-row" for="seVolume"><span>SEの音量</span><output id="seVolumeValue" for="seVolume"></output><input id="seVolume" type="range" min="0" max="100" step="1"></label>
+<label class="volume-row" for="gameSpeed"><span id="gameSpeedLabel">ゲーム速度</span><select class="pill" id="gameSpeed"><option value="1" selected>1×</option><option value="2">2×</option></select></label>
 <button type="button" class="pill" id="optionsClose">タイトルへ戻る</button>
 </section>
 <section id="catalogPanel" class="start-submenu" aria-labelledby="catalogHeading" hidden>
@@ -1207,7 +1208,16 @@ function hud(){
   }
 }
 function render(){c.save();if(g.shake>0&&g.mode==='play')c.translate(Math.sin(g.t*102)*g.shake*.34,Math.cos(g.t*69)*g.shake*.24);background();drawItems();drawWerewolfWaves();drawEnemies();drawSirenNotes();player();particles();if(g.flash>0){c.fillStyle=`rgba(246,135,209,${g.flash*.30})`;c.fillRect(0,0,W,H);}c.restore();hud();}
-function tick(now){if(!last)last=now;const dt=Math.min(.04,Math.max(0,(now-last)/1000));last=now;update(dt);render();raf=requestAnimationFrame(tick);}
+// Use extra bounded simulation steps, never a doubled collision delta.
+const gameSpeedControl=document.getElementById('gameSpeed');
+document.getElementById('gameSpeedLabel').textContent=
+ ({ja:'ゲーム速度',en:'Game speed','zh-CN':'游戏速度'})[document.documentElement.lang]||'ゲーム速度';
+function advanceFrame(dt){
+ const doublePlay=g.mode==='play'&&gameSpeedControl.value==='2';
+ update(dt);
+ if(doublePlay&&g.mode==='play')update(dt);
+}
+function tick(now){if(!last)last=now;const dt=Math.min(.04,Math.max(0,(now-last)/1000));last=now;advanceFrame(dt);render();raf=requestAnimationFrame(tick);}
 const CATALOG_GROUPS=[["marie","spunky","specter","lantern","frost"],["fairy","catgirl","witch","snow","doll"],["jiangshi","stein","ghoul","yeti","skeleton","mummy","lich","werewolf","siren"],["dullahan","succubus","youko","alucard","fallen","masteralucard"]];
 const CATALOG_ENTRIES={
  "marie": {
