@@ -1,5 +1,5 @@
 {
-  "index.html": "8f986ee4eda45b41079d8e61ee5617011366c029adddd171b0a1402492b67054",
+  "index.html": "88a227a7418fb494c30e9e315130ed7d59bd1e6b954cbb93b5814a9a395df4f4",
   "test-3000m.html": "c34bbadef0ad675546c64ecf2f2761bb264ad706be529b7343a5a848af590f57",
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "confetti_cannonade.mp3": "aa8f0119e3eb7c731bf56c9c7ebaaf39ef068f4297df602efcf47c9d11270718",
@@ -207,8 +207,8 @@
   "assets/frost-walk2-v1.webp": "d25ac8199eeb2a411b581ac7f090db5dbc21465ef5730fee09ad152aefec4177",
   "assets/frost-attack-v1.webp": "68475d2b53723f6e47a2002f6f37d3477f71107651070d56f047f15047e522fe",
   "assets/frost-death-v1.webp": "710af98aba2fe18d7f66745d4a0f91e231031a68db3206d8e1a517d880489d3e",
-  "game-source.html": "93d87e4675ab9f7928b0009ec76b134311976d269bb872cd2e55b95a099aba5d",
-  "smasher-locales.js": "fd0c650b77b8ee72edb176537039732d7be9845d199f10f5ad501dce6e6f55de",
+  "game-source.html": "60d880bc2aead7fbc5cf5b619981d344a22cde55f12f948f012b897675b48b32",
+  "smasher-locales.js": "68efde0e9056c99487adf2b20a1c114d17f9b3373bf5b43f8581de7e96c4a8bb",
   "test-3000m-source.html": "45d3ce13ade46d5f82bceb8a788d7715b6b41f667ccd6d54d9c31a01ef5f7210",
   "smasher-3000m-locales.js": "a9eb346a8ab3b5c65d192685f810c08d2d53a724efb1b5dad6ec746f7935944a",
   "assets/jiangshi-redraw/jiangshi0.webp": "5f5592bcfa37ccc107ad2afb765c1c9076b82ea3eba9f6a8fa6d702b0c9ed33e",
@@ -220,5 +220,10 @@
   "assets/lantern-redraw/lantern1.webp": "8a914527aec5f1e1127cdc5d032338e8491a3c0a895d16b738435249abbd8229",
   "assets/lantern-redraw/lantern2.webp": "b8a45121fde2948942722faf040d5c7a439c83d3d8dbeb0df5dad5313885a9d3",
   "assets/lantern-redraw/lantern_attack0.webp": "d9f3099c52cac04061c8369a0defddf0fb82ef5cd2fa4296cc50d577baaa8208",
-  "assets/lantern-redraw/lantern_death0.webp": "836aac28c549e7e30b451ebb51e4d86c08ba9fc5f7a4614a61a196fa1c349724"
+  "assets/lantern-redraw/lantern_death0.webp": "836aac28c549e7e30b451ebb51e4d86c08ba9fc5f7a4614a61a196fa1c349724",
+  "assets/lich-redraw/lich0.webp": "8bc6d77eb0791703620e1122c86be05e4b234e46844bec0306269d3638c58b94",
+  "assets/lich-redraw/lich1.webp": "71d5a3a11a1a907495f3cb6bd6d84c8436312f877945a01c7c4a18eddcbd6b48",
+  "assets/lich-redraw/lich2.webp": "2ee9d812a12268bc0816744073a541408b7ee31904fd7113b85369b4f9ffa330",
+  "assets/lich-redraw/lich_attack0.webp": "6bd7960ace238b677a62a7574393f3e98f8db76bd767f012bdfa5d0c7e7191cb",
+  "assets/lich-redraw/lich_death0.webp": "471df964048b3958a7cbc937d64ccde9144ea6581b155fa0f3c8e7235ae89f89"
 }
